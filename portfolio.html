@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to my portfolio</h1>
+    </header>
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <p>Hello! I am a web developer with a passion for creating dynamic and responsive websites. I have
+                experience in HTML, CSS, JavaScript, and various frameworks.</p>
+        </section>
+        <section>
+            <h2>Education</h2>
+            <p>I hold a Bachelor's degree in Computer Science from XYZ University, where I developed a strong foundation
+                in programming and software development.</p>
+        </section>
+        <section>
+            <h2>experience</h2>
+            <p>I have worked on several projects, including e-commerce websites, personal blogs, and web applications.
+                My experience includes both front-end and back-end development.</p>
+        </section>
+        <section>
+            <h2>Hobbies</h2>
+            <p>In my free time, I enjoy hiking, photography, and exploring new technologies. I also love contributing to
+                open-source projects and learning new programming languages.</p>
+        </section>
+        <section>
+            <h2>Contact Me</h2>
+            <p>If you would like to get in touch, feel free to reach out via email at
+        </section>
+        <section>
+            <h2>Favourite Song</h2>
+            <p>One of my favorite songs is "Attention" by Charlie puth. Its unique structure and powerful lyrics have
+                always inspired me.</p>
+            <audio controls>
+                <source src="media/Attention.mp3" type="audio/mpeg">
+
+                Your browser does not support the audio element.
+            </audio>
+            <br><br>
+        </section>
+        <section>
+            <h2>Favourite Destination</h2>
+            <p>One of my favorite travel destinations is Kyoto, Japan. The blend of traditional culture and modern
+                technology is fascinating, and the city's beautiful temples and gardens offer a serene escape from the
+                hustle and bustle of city life.</p>
+            <img src="media/licensed-image.jpg" alt="Kyoto, Japan" width="600" height="400">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d307040.2458603431!2d135.64262629841372!3d35.01785984989685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001a8d6cd3cc3f1%3A0xc0961d366bbb1d3d!2sKyoto%2C%20Japan!5e0!3m2!1sen!2sin!4v1754463406923!5m2!1sen!2sin"
+                width="300" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+        <section>
+            <h2>Favourite Video</h2>
+            <p>
+
+            </p>
+            <video controls width="320" height="240">
+                <source src="media/nature.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <br><br>
+            <p>Here is a video that I find inspiring. It showcases the beauty of nature and the importance of preserving
+                our environment.</p>
+        </section>
+        <section>
+            <h2>Favourite YouTube video</h2>
+            <p>Its about book five rings written by "Miyamoto Musashi  "</p>
+            <iframe width="360" height="215" src="https://www.youtube.com/embed/gRh57oXfmV8?si=kziveiqk0r_mNnw-"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </section>
+        <h2>your Details</h2>
+         <!-- method: POST sends data securely; GET sends data in URL -->
+  <form action="https://formsubmit.co/your@email.com" method="post">
+
+    <!-- Label tags describe each field -->
+    <label for="name">Full Name:</label>
+    <!-- type="text" creates a single-line text box -->
+    <input type="text" id="name" name="fullname" required>
+    <br><br>
+
+    <label for="email">Email Address:</label>
+    <!-- type="email" ensures email format validation -->
+    <input type="email" id="name" name="email" required>
+    <br><br>
+
+    <label for="password">Password:</label>
+    <!-- type="password" hides the input text -->
+    <input type="password" id="password" name="password" required>
+    <br><br>
+
+    <!-- Radio buttons allow only one option to be selected -->
+    <p>Gender:</p>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+    <br><br>
+
+    <!-- Checkboxes allow multiple selections -->
+    <p>Select your interests:</p>
+    <input type="checkbox" id="coding" name="interests" value="coding">
+    <label for="coding">Coding</label>
+
+    <input type="checkbox" id="music" name="interests" value="music">
+    <label for="music">Music</label>
+    <br><br>
+
+    <!-- Dropdown selection menu using select and option -->
+    <label for="course">Select Course:</label>
+    <select id="course" name="course">  
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="javascript">JavaScript</option>
+      <option value="express">Express</option>
+   </select>
+    <br><br>
+
+    <!-- Textarea allows multi-line input -->
+    <label for="feedback">Your Feedback:</label><br>
+    <textarea id="feedback" name="feedback" rows="4" cols="40"></textarea>
+    <br><br>
+
+    <!-- Text area for story. -->
+    <label for="story">Your story</label><br>
+
+    <textarea name="" id="story"></textarea><br><br>
+
+    <!-- Uploading a file -->
+    <!-- <label for="resume">Upload Resume:</label>
+    <input type="file" id="resume" name="resume">
+    <br><br> -->
+
+    <!-- Submit button sends the form -->
+    <input type="submit" value="Register">
+
+    <button type="submit">Submit the form</button>
+    
+    <button type="reset">reset the form</button>
+
+    <!-- Reset button clears the form inputs -->
+    <input type="reset" value="Reset Form">
+
+  </form>
+    </main>
+</body>
+
+</html>
